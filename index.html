@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore and filter fictional internship opportunities.">
+  <title>Internship Board | Find your next opportunity</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to internship listings</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="Launchpad home"><span class="brand-mark" aria-hidden="true">L</span> launchpad<span class="brand-dot">.</span></a>
+      <span class="header-note">Early-career opportunities</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1 id="page-title">Find work that<br><span>moves you forward.</span></h1>
+        <p class="hero-description">Explore beginner-friendly internships, build real skills, and take the next step in your career.</p>
+        <div class="hero-meta"><span><span class="meta-dot" aria-hidden="true"></span> Opportunities for learners</span><span>·</span><span>Updated regularly</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card art-card-back"></div>
+        <div class="art-card art-card-front"><span class="art-icon">↗</span><span class="art-line wide"></span><span class="art-line"></span><span class="art-chip">Your next move</span></div>
+        <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+      </div>
+    </section>
+
+    <section class="listing-section" aria-labelledby="listing-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE OPPORTUNITIES</p><h2 id="listing-title">Internships worth exploring</h2></div>
+        <p class="section-aside">A small step can lead somewhere big.</p>
+      </div>
+
+      <form class="filters" role="search" aria-label="Filter internships" id="filter-form">
+        <div class="search-field">
+          <label for="search-input">Search internships</label>
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="search-input" name="search" type="search" placeholder="Try “frontend” or “JavaScript”" autocomplete="off">
+        </div>
+        <div class="domain-field">
+          <label for="domain-filter">Domain</label>
+          <select id="domain-filter" name="domain">
+            <option value="all">All domains</option>
+          </select>
+        </div>
+        <button class="reset-button" type="reset">Clear filters</button>
+      </form>
+
+      <div class="results-row">
+        <p id="results-count" class="results-count" aria-live="polite">Loading opportunities…</p>
+        <span class="results-hint">Fictional sample listings</span>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite" hidden></div>
+      <div id="internship-grid" class="internship-grid" aria-label="Internship results"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner"><a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">L</span> launchpad<span class="brand-dot">.</span></a><p>Made for the next generation of doers.</p><span>Internship Board · Demo project</span></div>
+  </footer>
+</body>
+</html>
